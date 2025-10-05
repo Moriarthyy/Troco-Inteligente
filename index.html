@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Troco Inteligente</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Troco Inteligente</h1>
+<p class="lead">Informe o valor da compra, valor pago e a quantidade de cada nota/moeda no caixa.</p>
+</header>
+
+
+<div class="container card">
+<label>Valor da compra (R$):</label>
+<input id="valorCompra" type="text" placeholder="Ex: 37,45">
+
+
+<label>Valor pago (R$):</label>
+<input id="valorPago" type="text" placeholder="Ex: 50,00">
+
+
+<h3>Notas e Moedas no Caixa</h3>
+<div style="display:flex; gap:20px; flex-wrap:wrap;">
+  <table id="tabelaCedulas">
+    <thead>
+      <tr><th>Valor</th><th>Quantidade</th></tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <table id="tabelaMoedas">
+    <thead>
+      <tr><th>Valor</th><th>Quantidade</th></tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+  <div id="resultado"></div>
+  <div id="confirmarTroco"></div>
+</div>
+
+<div>
+  <button onclick="calcularTroco()" id="calcular">Calcular Troco</button>
+</div>
+</div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>

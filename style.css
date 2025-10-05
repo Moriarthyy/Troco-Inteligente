@@ -1,0 +1,179 @@
+:root {
+  --bg: #0f1724;
+  --card: #0b1220;
+  --accent: #06b6d4;
+  --muted: #94a3b8;
+  --glass: rgba(255,255,255,0.03);
+}
+
+body {
+  margin: 0;
+  font-family: Inter,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+  background: linear-gradient(180deg,#071025 0%,#071529 100%);
+  color: #e6eef6;
+}
+
+.wrap {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+header .lead {
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.container.card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.6);
+  margin-top: 20px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+input[type="text"], input[type="number"] {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.04);
+  background: var(--glass);
+  color: inherit;
+  margin-top: 4px;
+}
+
+table {
+  width: 100%;
+  max-width: 220px;
+  border-collapse: collapse;
+  margin-top: 10px;
+  background: var(--glass);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 8px;
+  text-align: left;
+  font-size: 13px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+th {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg,var(--accent),#60a5fa);
+  color: #032;
+  cursor: pointer;
+  font-weight: 700;
+  width: 100%;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+#resultado {
+  margin-top: 15px;
+  font-weight: bold;
+  background: var(--glass);
+  padding: 10px;
+  border-radius: 8px;
+  white-space: pre-line;
+}
+
+.container.card > div {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+/* ============================= */
+/* ======= RESPONSIVIDADE ====== */
+/* ============================= */
+
+/* Tablets e telas médias */
+@media (max-width: 768px) {
+  .wrap {
+    padding: 15px;
+  }
+
+  .container.card {
+    padding: 15px;
+  }
+
+  table {
+    max-width: 100%;
+  }
+
+  .container.card > div {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  button {
+    font-size: 15px;
+    padding: 12px;
+  }
+}
+
+/* Celulares */
+@media (max-width: 480px) {
+  .wrap {
+    margin: 10px;
+    padding: 10px;
+  }
+
+  .container.card > div {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  table {
+    max-width: 100%;
+  }
+
+  input[type="text"], input[type="number"] {
+    font-size: 14px;
+  }
+
+  label {
+    font-size: 12px;
+  }
+
+  h3 {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  button {
+    width: 100%;
+    font-size: 16px;
+    margin-top: 20px;
+  }
+
+  #resultado {
+    font-size: 14px;
+  }
+}
